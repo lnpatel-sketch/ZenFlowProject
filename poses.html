@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenflow | Yoga Poses</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-top">
+            <div class="branding">
+                <h1 class="logo">Zenflow</h1>
+                <p class="tagline">Yoga for all levels, customized for your comfort</p>
+            </div>
+            
+            <div class="newsletter-container">
+                <p class="form-title">Weekly Zen Newsletter</p>
+                <form action="#" method="post" class="header-form">
+                    <input type="text" name="fname" placeholder="First Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <select name="experience">
+                        <option value="" disabled selected>Experience Level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                    <div class="form-radio-group">
+                        <span>Goal:</span>
+                        <label><input type="radio" name="goal" value="stress"> Stress</label>
+                        <label><input type="radio" name="goal" value="flex"> Flex</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Sign Up</button>
+                </form>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="container">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="poses.html">Poses</a></li>
+                <li><a href="breathwork.html">Breathwork</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="intro-section">
+            <h2>Common Yoga Poses</h2>
+            <p>Explore these foundational poses to begin your practice. These movements are designed to help you de-stress and focus on the present moment.</p>
+        </section>
+
+        <section class="infographics-grid">
+            <div class="info-item">
+                <h3>Child's Pose</h3>
+                <p>How to move: Kneel on the floor, touch your big toes together, and sit on your heels. Fold forward and rest your forehead on the mat.</p>
+                <img src="childs pose.jpg" alt="A person performing Child's Pose" class="pose-photo">
+            </div>
+            <div class="info-item">
+                <h3>Downward Dog</h3>
+                <p>How to move: From all fours, tuck your toes and lift your hips toward the ceiling, forming an inverted "V" shape.</p>
+                <img src="downward dog.jpg" alt="A person performing Downward Dog" class="pose-photo">
+            </div>
+            <div class="info-item">
+                <h3>Cat Cow</h3>
+                <p>How to move: On all fours, alternate between arching your back (Cow) and rounding your spine toward the ceiling (Cat), moving with your breath.</p>
+                <img src="cat cow.jpg" alt="A person performing Cat Cow" class="pose-photo">
+            </div>
+        </section>
+
+        <section class="table-section">
+            <h2>How to help your pain?</h2>
+            <p>Use this table to find which pose best addresses your specific needs.</p>
+            
+            <table class="pain-table">
+                <thead>
+                    <tr>
+                        <th>Yoga Pose</th>
+                        <th>Back Pain</th>
+                        <th>Neck Pain</th>
+                        <th>Flexibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cat Cow</td>
+                        <td>✔</td>
+                        <td>✔</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Child's pose</td>
+                        <td>✔</td>
+                        <td>✔</td>
+                        <td>✔</td>
+                    </tr>
+                    <tr>
+                        <td>Downward Dog</td>
+                        <td>✔</td>
+                        <td></td>
+                        <td>✔</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+        </section>
+    </main>
+
+    <footer>
+        <nav class="footer-nav">
+            <ul class="container">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="poses.html">Poses</a></li>
+                <li><a href="breathwork.html">Breathwork</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+        Copyright &copy; 2026 ZenFlow<br>
+        <a href="mailto:liananpatel@gmail.com">liananpatel@gmail.com</a>
+    </footer>
+
+</body>
+</html>
